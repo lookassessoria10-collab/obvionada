@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><title>Episódio</title>
+<style>
+@font-face{font-family:"Archivo Estudio";src:url("assets/fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%}
+html,body{margin:0;background:#141b34}
+#root{position:relative;width:{{L}}px;height:{{A}}px;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="{{DUR}}" data-width="{{L}}" data-height="{{A}}" data-fps="30" data-no-timeline>
+<canvas id="mundo"></canvas><canvas id="grafica"></canvas>
+<audio id="mix" src="assets/mix.wav" data-start="0" data-duration="{{DUR}}" data-track-index="2"></audio>
+</div>
+<script src="assets/cena.js"></script>
+</body></html>

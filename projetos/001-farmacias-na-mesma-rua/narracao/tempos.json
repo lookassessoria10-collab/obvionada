@@ -1,0 +1,1578 @@
+{
+ "blocos": {
+  "gancho": [
+   0.3,
+   10.503
+  ],
+  "numero": [
+   10.923,
+   17.587
+  ],
+  "simulacao": [
+   18.007,
+   39.627
+  ],
+  "regra": [
+   40.047,
+   54.864
+  ],
+  "produtos": [
+   55.284,
+   67.895
+  ],
+  "fecham": [
+   68.315,
+   80.477
+  ],
+  "fim": [
+   80.897,
+   87.582
+  ]
+ },
+ "marcas": {
+  "f1": 0.372,
+  "f2": 1.404,
+  "f3": 2.372,
+  "f4": 3.639,
+  "pergunta": 6.394,
+  "logica": 7.985,
+  "n94": 12.202,
+  "n2300": 15.51,
+  "duas": 20.681,
+  "perto": 22.203,
+  "meio": 25.469,
+  "passoA": 27.167,
+  "passoB": 30.937,
+  "colam": 32.545,
+  "autor": 35.767,
+  "lei": 42.833,
+  "raio": 46.733,
+  "stf": 48.711,
+  "motivo": 52.397,
+  "cem": 58.436,
+  "trinta": 61.336,
+  "passando": 63.265,
+  "abriram": 73.651,
+  "fecharam": 77.733,
+  "fim": 83.772
+ },
+ "palavras": [
+  {
+   "t": "Farmácia.",
+   "ini": 0.372,
+   "fim": 1.132,
+   "bloco": "gancho"
+  },
+  {
+   "t": "Drogaria.",
+   "ini": 1.404,
+   "fim": 2.121,
+   "bloco": "gancho"
+  },
+  {
+   "t": "Outra",
+   "ini": 2.372,
+   "fim": 2.672,
+   "bloco": "gancho"
+  },
+  {
+   "t": "farmácia.",
+   "ini": 2.722,
+   "fim": 3.388,
+   "bloco": "gancho"
+  },
+  {
+   "t": "E",
+   "ini": 3.639,
+   "fim": 3.689,
+   "bloco": "gancho"
+  },
+  {
+   "t": "mais",
+   "ini": 3.764,
+   "fim": 4.089,
+   "bloco": "gancho"
+  },
+  {
+   "t": "uma",
+   "ini": 4.114,
+   "fim": 4.264,
+   "bloco": "gancho"
+  },
+  {
+   "t": "na",
+   "ini": 4.289,
+   "fim": 4.339,
+   "bloco": "gancho"
+  },
+  {
+   "t": "esquina.",
+   "ini": 4.364,
+   "fim": 4.889,
+   "bloco": "gancho"
+  },
+  {
+   "t": "Quem",
+   "ini": 5.119,
+   "fim": 5.369,
+   "bloco": "gancho"
+  },
+  {
+   "t": "olhou",
+   "ini": 5.419,
+   "fim": 5.694,
+   "bloco": "gancho"
+  },
+  {
+   "t": "pra",
+   "ini": 5.719,
+   "fim": 5.794,
+   "bloco": "gancho"
+  },
+  {
+   "t": "essa",
+   "ini": 5.819,
+   "fim": 6.019,
+   "bloco": "gancho"
+  },
+  {
+   "t": "rua",
+   "ini": 6.069,
+   "fim": 6.344,
+   "bloco": "gancho"
+  },
+  {
+   "t": "e",
+   "ini": 6.394,
+   "fim": 6.419,
+   "bloco": "gancho"
+  },
+  {
+   "t": "achou",
+   "ini": 6.469,
+   "fim": 6.744,
+   "bloco": "gancho"
+  },
+  {
+   "t": "que",
+   "ini": 6.794,
+   "fim": 6.844,
+   "bloco": "gancho"
+  },
+  {
+   "t": "cabia",
+   "ini": 6.894,
+   "fim": 7.169,
+   "bloco": "gancho"
+  },
+  {
+   "t": "mais",
+   "ini": 7.194,
+   "fim": 7.419,
+   "bloco": "gancho"
+  },
+  {
+   "t": "uma?",
+   "ini": 7.444,
+   "fim": 7.713,
+   "bloco": "gancho"
+  },
+  {
+   "t": "Parece",
+   "ini": 7.985,
+   "fim": 8.435,
+   "bloco": "gancho"
+  },
+  {
+   "t": "erro.",
+   "ini": 8.485,
+   "fim": 8.852,
+   "bloco": "gancho"
+  },
+  {
+   "t": "Mas",
+   "ini": 9.103,
+   "fim": 9.278,
+   "bloco": "gancho"
+  },
+  {
+   "t": "tem",
+   "ini": 9.328,
+   "fim": 9.528,
+   "bloco": "gancho"
+  },
+  {
+   "t": "uma",
+   "ini": 9.553,
+   "fim": 9.728,
+   "bloco": "gancho"
+  },
+  {
+   "t": "lógica",
+   "ini": 9.778,
+   "fim": 10.228,
+   "bloco": "gancho"
+  },
+  {
+   "t": "aí.",
+   "ini": 10.278,
+   "fim": 10.503,
+   "bloco": "gancho"
+  },
+  {
+   "t": "O",
+   "ini": 10.952,
+   "fim": 11.002,
+   "bloco": "numero"
+  },
+  {
+   "t": "Brasil",
+   "ini": 11.052,
+   "fim": 11.452,
+   "bloco": "numero"
+  },
+  {
+   "t": "tem",
+   "ini": 11.502,
+   "fim": 11.702,
+   "bloco": "numero"
+  },
+  {
+   "t": "cerca",
+   "ini": 11.777,
+   "fim": 12.077,
+   "bloco": "numero"
+  },
+  {
+   "t": "de",
+   "ini": 12.102,
+   "fim": 12.177,
+   "bloco": "numero"
+  },
+  {
+   "t": "94 mil",
+   "ini": 12.202,
+   "fim": 13.327,
+   "bloco": "numero"
+  },
+  {
+   "t": "farmácias.",
+   "ini": 13.377,
+   "fim": 14.08,
+   "bloco": "numero"
+  },
+  {
+   "t": "Dá",
+   "ini": 14.31,
+   "fim": 14.435,
+   "bloco": "numero"
+  },
+  {
+   "t": "mais",
+   "ini": 14.485,
+   "fim": 14.81,
+   "bloco": "numero"
+  },
+  {
+   "t": "ou",
+   "ini": 14.86,
+   "fim": 14.935,
+   "bloco": "numero"
+  },
+  {
+   "t": "menos",
+   "ini": 14.985,
+   "fim": 15.335,
+   "bloco": "numero"
+  },
+  {
+   "t": "uma",
+   "ini": 15.36,
+   "fim": 15.485,
+   "bloco": "numero"
+  },
+  {
+   "t": "pra",
+   "ini": 15.51,
+   "fim": 15.635,
+   "bloco": "numero"
+  },
+  {
+   "t": "cada",
+   "ini": 15.685,
+   "fim": 15.91,
+   "bloco": "numero"
+  },
+  {
+   "t": "2.300",
+   "ini": 15.96,
+   "fim": 16.985,
+   "bloco": "numero"
+  },
+  {
+   "t": "pessoas.",
+   "ini": 17.035,
+   "fim": 17.587,
+   "bloco": "numero"
+  },
+  {
+   "t": "Imagina",
+   "ini": 18.036,
+   "fim": 18.461,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "uma",
+   "ini": 18.486,
+   "fim": 18.636,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "rua",
+   "ini": 18.686,
+   "fim": 18.886,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "com",
+   "ini": 18.936,
+   "fim": 19.061,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "clientes",
+   "ini": 19.111,
+   "fim": 19.561,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "do",
+   "ini": 19.586,
+   "fim": 19.636,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "começo",
+   "ini": 19.686,
+   "fim": 20.011,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "ao",
+   "ini": 20.036,
+   "fim": 20.136,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "fim,",
+   "ini": 20.211,
+   "fim": 20.611,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "e",
+   "ini": 20.681,
+   "fim": 20.731,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "só",
+   "ini": 20.781,
+   "fim": 20.931,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "duas",
+   "ini": 20.981,
+   "fim": 21.206,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "farmácias.",
+   "ini": 21.256,
+   "fim": 21.952,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "Cada",
+   "ini": 22.203,
+   "fim": 22.453,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "pessoa",
+   "ini": 22.503,
+   "fim": 22.903,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "vai",
+   "ini": 22.953,
+   "fim": 23.078,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "na",
+   "ini": 23.103,
+   "fim": 23.178,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "mais",
+   "ini": 23.228,
+   "fim": 23.453,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "perto.",
+   "ini": 23.528,
+   "fim": 23.923,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "Com",
+   "ini": 24.174,
+   "fim": 24.299,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "uma",
+   "ini": 24.324,
+   "fim": 24.449,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "em",
+   "ini": 24.474,
+   "fim": 24.574,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "cada",
+   "ini": 24.624,
+   "fim": 24.874,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "ponta,",
+   "ini": 24.949,
+   "fim": 25.399,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "elas",
+   "ini": 25.469,
+   "fim": 25.669,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "dividem",
+   "ini": 25.694,
+   "fim": 26.144,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "a",
+   "ini": 26.194,
+   "fim": 26.219,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "rua",
+   "ini": 26.269,
+   "fim": 26.419,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "ao",
+   "ini": 26.444,
+   "fim": 26.494,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "meio.",
+   "ini": 26.544,
+   "fim": 26.916,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "Se",
+   "ini": 27.167,
+   "fim": 27.242,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "a",
+   "ini": 27.292,
+   "fim": 27.317,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "azul",
+   "ini": 27.367,
+   "fim": 27.592,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "anda",
+   "ini": 27.617,
+   "fim": 27.767,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "um",
+   "ini": 27.792,
+   "fim": 27.867,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "pouco",
+   "ini": 27.917,
+   "fim": 28.167,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "pro",
+   "ini": 28.217,
+   "fim": 28.317,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "centro,",
+   "ini": 28.392,
+   "fim": 28.942,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "ela",
+   "ini": 29.042,
+   "fim": 29.217,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "toma",
+   "ini": 29.267,
+   "fim": 29.492,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "clientes",
+   "ini": 29.542,
+   "fim": 30.042,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "da",
+   "ini": 30.067,
+   "fim": 30.142,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "laranja.",
+   "ini": 30.167,
+   "fim": 30.686,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "A",
+   "ini": 30.937,
+   "fim": 30.987,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "laranja",
+   "ini": 31.037,
+   "fim": 31.487,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "faz",
+   "ini": 31.562,
+   "fim": 31.762,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "o",
+   "ini": 31.787,
+   "fim": 31.812,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "mesmo.",
+   "ini": 31.862,
+   "fim": 32.294,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "E",
+   "ini": 32.545,
+   "fim": 32.595,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "as",
+   "ini": 32.645,
+   "fim": 32.745,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "duas",
+   "ini": 32.795,
+   "fim": 33.02,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "terminam",
+   "ini": 33.07,
+   "fim": 33.445,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "coladas,",
+   "ini": 33.495,
+   "fim": 33.995,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "no",
+   "ini": 34.02,
+   "fim": 34.12,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "meio",
+   "ini": 34.17,
+   "fim": 34.37,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "da",
+   "ini": 34.395,
+   "fim": 34.495,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "rua.",
+   "ini": 34.545,
+   "fim": 34.862,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "O",
+   "ini": 35.092,
+   "fim": 35.117,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "economista",
+   "ini": 35.142,
+   "fim": 35.717,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "Harold",
+   "ini": 35.767,
+   "fim": 36.017,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "Hotelling",
+   "ini": 36.067,
+   "fim": 36.592,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "publicou",
+   "ini": 36.642,
+   "fim": 37.067,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "esse",
+   "ini": 37.092,
+   "fim": 37.242,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "raciocínio",
+   "ini": 37.267,
+   "fim": 37.892,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "em",
+   "ini": 37.917,
+   "fim": 38.017,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "1929.",
+   "ini": 38.067,
+   "fim": 39.628,
+   "bloco": "simulacao"
+  },
+  {
+   "t": "A",
+   "ini": 40.098,
+   "fim": 40.148,
+   "bloco": "regra"
+  },
+  {
+   "t": "cidade",
+   "ini": 40.198,
+   "fim": 40.598,
+   "bloco": "regra"
+  },
+  {
+   "t": "de",
+   "ini": 40.623,
+   "fim": 40.698,
+   "bloco": "regra"
+  },
+  {
+   "t": "São",
+   "ini": 40.748,
+   "fim": 40.898,
+   "bloco": "regra"
+  },
+  {
+   "t": "Paulo",
+   "ini": 40.948,
+   "fim": 41.298,
+   "bloco": "regra"
+  },
+  {
+   "t": "já",
+   "ini": 41.373,
+   "fim": 41.523,
+   "bloco": "regra"
+  },
+  {
+   "t": "tentou",
+   "ini": 41.573,
+   "fim": 41.948,
+   "bloco": "regra"
+  },
+  {
+   "t": "impedir.",
+   "ini": 41.973,
+   "fim": 42.628,
+   "bloco": "regra"
+  },
+  {
+   "t": "Uma",
+   "ini": 42.833,
+   "fim": 43.008,
+   "bloco": "regra"
+  },
+  {
+   "t": "lei",
+   "ini": 43.058,
+   "fim": 43.233,
+   "bloco": "regra"
+  },
+  {
+   "t": "de",
+   "ini": 43.258,
+   "fim": 43.333,
+   "bloco": "regra"
+  },
+  {
+   "t": "1991",
+   "ini": 43.383,
+   "fim": 45.133,
+   "bloco": "regra"
+  },
+  {
+   "t": "só",
+   "ini": 45.183,
+   "fim": 45.308,
+   "bloco": "regra"
+  },
+  {
+   "t": "liberava",
+   "ini": 45.333,
+   "fim": 45.808,
+   "bloco": "regra"
+  },
+  {
+   "t": "farmácia",
+   "ini": 45.858,
+   "fim": 46.408,
+   "bloco": "regra"
+  },
+  {
+   "t": "nova",
+   "ini": 46.483,
+   "fim": 46.708,
+   "bloco": "regra"
+  },
+  {
+   "t": "a",
+   "ini": 46.733,
+   "fim": 46.758,
+   "bloco": "regra"
+  },
+  {
+   "t": "200",
+   "ini": 46.783,
+   "fim": 47.208,
+   "bloco": "regra"
+  },
+  {
+   "t": "metros",
+   "ini": 47.258,
+   "fim": 47.583,
+   "bloco": "regra"
+  },
+  {
+   "t": "da",
+   "ini": 47.608,
+   "fim": 47.683,
+   "bloco": "regra"
+  },
+  {
+   "t": "mais",
+   "ini": 47.708,
+   "fim": 47.933,
+   "bloco": "regra"
+  },
+  {
+   "t": "próxima.",
+   "ini": 47.983,
+   "fim": 48.482,
+   "bloco": "regra"
+  },
+  {
+   "t": "Em",
+   "ini": 48.711,
+   "fim": 48.811,
+   "bloco": "regra"
+  },
+  {
+   "t": "1998,",
+   "ini": 48.836,
+   "fim": 50.686,
+   "bloco": "regra"
+  },
+  {
+   "t": "o",
+   "ini": 50.766,
+   "fim": 50.816,
+   "bloco": "regra"
+  },
+  {
+   "t": "Supremo",
+   "ini": 50.866,
+   "fim": 51.266,
+   "bloco": "regra"
+  },
+  {
+   "t": "derrubou",
+   "ini": 51.291,
+   "fim": 51.666,
+   "bloco": "regra"
+  },
+  {
+   "t": "a",
+   "ini": 51.691,
+   "fim": 51.716,
+   "bloco": "regra"
+  },
+  {
+   "t": "regra.",
+   "ini": 51.766,
+   "fim": 52.168,
+   "bloco": "regra"
+  },
+  {
+   "t": "Para",
+   "ini": 52.397,
+   "fim": 52.522,
+   "bloco": "regra"
+  },
+  {
+   "t": "o",
+   "ini": 52.547,
+   "fim": 52.572,
+   "bloco": "regra"
+  },
+  {
+   "t": "tribunal,",
+   "ini": 52.622,
+   "fim": 53.147,
+   "bloco": "regra"
+  },
+  {
+   "t": "ela",
+   "ini": 53.172,
+   "fim": 53.347,
+   "bloco": "regra"
+  },
+  {
+   "t": "prejudicava",
+   "ini": 53.397,
+   "fim": 54.072,
+   "bloco": "regra"
+  },
+  {
+   "t": "o",
+   "ini": 54.097,
+   "fim": 54.122,
+   "bloco": "regra"
+  },
+  {
+   "t": "consumidor.",
+   "ini": 54.172,
+   "fim": 54.864,
+   "bloco": "regra"
+  },
+  {
+   "t": "E",
+   "ini": 55.335,
+   "fim": 55.385,
+   "bloco": "produtos"
+  },
+  {
+   "t": "tem",
+   "ini": 55.435,
+   "fim": 55.685,
+   "bloco": "produtos"
+  },
+  {
+   "t": "outro",
+   "ini": 55.735,
+   "fim": 55.985,
+   "bloco": "produtos"
+  },
+  {
+   "t": "motivo",
+   "ini": 56.035,
+   "fim": 56.585,
+   "bloco": "produtos"
+  },
+  {
+   "t": "pra",
+   "ini": 56.635,
+   "fim": 56.785,
+   "bloco": "produtos"
+  },
+  {
+   "t": "querer",
+   "ini": 56.835,
+   "fim": 57.135,
+   "bloco": "produtos"
+  },
+  {
+   "t": "movimento",
+   "ini": 57.185,
+   "fim": 57.66,
+   "bloco": "produtos"
+  },
+  {
+   "t": "na",
+   "ini": 57.685,
+   "fim": 57.785,
+   "bloco": "produtos"
+  },
+  {
+   "t": "porta.",
+   "ini": 57.835,
+   "fim": 58.207,
+   "bloco": "produtos"
+  },
+  {
+   "t": "De",
+   "ini": 58.436,
+   "fim": 58.511,
+   "bloco": "produtos"
+  },
+  {
+   "t": "cada",
+   "ini": 58.561,
+   "fim": 58.786,
+   "bloco": "produtos"
+  },
+  {
+   "t": "100",
+   "ini": 58.836,
+   "fim": 59.061,
+   "bloco": "produtos"
+  },
+  {
+   "t": "reais",
+   "ini": 59.111,
+   "fim": 59.436,
+   "bloco": "produtos"
+  },
+  {
+   "t": "vendidos",
+   "ini": 59.486,
+   "fim": 60.036,
+   "bloco": "produtos"
+  },
+  {
+   "t": "pelas",
+   "ini": 60.086,
+   "fim": 60.311,
+   "bloco": "produtos"
+  },
+  {
+   "t": "grandes",
+   "ini": 60.361,
+   "fim": 60.711,
+   "bloco": "produtos"
+  },
+  {
+   "t": "redes,",
+   "ini": 60.761,
+   "fim": 61.286,
+   "bloco": "produtos"
+  },
+  {
+   "t": "31",
+   "ini": 61.336,
+   "fim": 61.986,
+   "bloco": "produtos"
+  },
+  {
+   "t": "não",
+   "ini": 62.011,
+   "fim": 62.161,
+   "bloco": "produtos"
+  },
+  {
+   "t": "são",
+   "ini": 62.211,
+   "fim": 62.361,
+   "bloco": "produtos"
+  },
+  {
+   "t": "de",
+   "ini": 62.386,
+   "fim": 62.461,
+   "bloco": "produtos"
+  },
+  {
+   "t": "remédio.",
+   "ini": 62.511,
+   "fim": 63.036,
+   "bloco": "produtos"
+  },
+  {
+   "t": "Pra",
+   "ini": 63.265,
+   "fim": 63.39,
+   "bloco": "produtos"
+  },
+  {
+   "t": "comprar",
+   "ini": 63.415,
+   "fim": 63.79,
+   "bloco": "produtos"
+  },
+  {
+   "t": "xampu,",
+   "ini": 63.84,
+   "fim": 64.265,
+   "bloco": "produtos"
+  },
+  {
+   "t": "ninguém",
+   "ini": 64.315,
+   "fim": 64.69,
+   "bloco": "produtos"
+  },
+  {
+   "t": "precisa",
+   "ini": 64.74,
+   "fim": 65.165,
+   "bloco": "produtos"
+  },
+  {
+   "t": "estar",
+   "ini": 65.19,
+   "fim": 65.465,
+   "bloco": "produtos"
+  },
+  {
+   "t": "doente.",
+   "ini": 65.515,
+   "fim": 66.052,
+   "bloco": "produtos"
+  },
+  {
+   "t": "Só",
+   "ini": 66.303,
+   "fim": 66.428,
+   "bloco": "produtos"
+  },
+  {
+   "t": "precisa",
+   "ini": 66.478,
+   "fim": 66.978,
+   "bloco": "produtos"
+  },
+  {
+   "t": "estar",
+   "ini": 67.003,
+   "fim": 67.278,
+   "bloco": "produtos"
+  },
+  {
+   "t": "passando.",
+   "ini": 67.328,
+   "fim": 67.895,
+   "bloco": "produtos"
+  },
+  {
+   "t": "Mas",
+   "ini": 68.366,
+   "fim": 68.516,
+   "bloco": "fecham"
+  },
+  {
+   "t": "ficar",
+   "ini": 68.566,
+   "fim": 68.891,
+   "bloco": "fecham"
+  },
+  {
+   "t": "perto",
+   "ini": 68.966,
+   "fim": 69.366,
+   "bloco": "fecham"
+  },
+  {
+   "t": "não",
+   "ini": 69.441,
+   "fim": 69.591,
+   "bloco": "fecham"
+  },
+  {
+   "t": "garante",
+   "ini": 69.616,
+   "fim": 70.041,
+   "bloco": "fecham"
+  },
+  {
+   "t": "sobreviver.",
+   "ini": 70.091,
+   "fim": 70.747,
+   "bloco": "fecham"
+  },
+  {
+   "t": "Em",
+   "ini": 70.976,
+   "fim": 71.076,
+   "bloco": "fecham"
+  },
+  {
+   "t": "um",
+   "ini": 71.101,
+   "fim": 71.176,
+   "bloco": "fecham"
+  },
+  {
+   "t": "ano,",
+   "ini": 71.226,
+   "fim": 71.476,
+   "bloco": "fecham"
+  },
+  {
+   "t": "até",
+   "ini": 71.521,
+   "fim": 71.696,
+   "bloco": "fecham"
+  },
+  {
+   "t": "março",
+   "ini": 71.746,
+   "fim": 72.046,
+   "bloco": "fecham"
+  },
+  {
+   "t": "de",
+   "ini": 72.071,
+   "fim": 72.146,
+   "bloco": "fecham"
+  },
+  {
+   "t": "2026,",
+   "ini": 72.196,
+   "fim": 73.571,
+   "bloco": "fecham"
+  },
+  {
+   "t": "abriram",
+   "ini": 73.651,
+   "fim": 74.001,
+   "bloco": "fecham"
+  },
+  {
+   "t": "5.183",
+   "ini": 74.076,
+   "fim": 75.926,
+   "bloco": "fecham"
+  },
+  {
+   "t": "farmácias",
+   "ini": 75.976,
+   "fim": 76.501,
+   "bloco": "fecham"
+  },
+  {
+   "t": "independentes.",
+   "ini": 76.526,
+   "fim": 77.482,
+   "bloco": "fecham"
+  },
+  {
+   "t": "E",
+   "ini": 77.733,
+   "fim": 77.783,
+   "bloco": "fecham"
+  },
+  {
+   "t": "fecharam",
+   "ini": 77.833,
+   "fim": 78.208,
+   "bloco": "fecham"
+  },
+  {
+   "t": "6.355.",
+   "ini": 78.283,
+   "fim": 80.477,
+   "bloco": "fecham"
+  },
+  {
+   "t": "Então",
+   "ini": 80.926,
+   "fim": 81.276,
+   "bloco": "fim"
+  },
+  {
+   "t": "aquelas",
+   "ini": 81.301,
+   "fim": 81.626,
+   "bloco": "fim"
+  },
+  {
+   "t": "quatro",
+   "ini": 81.676,
+   "fim": 82.126,
+   "bloco": "fim"
+  },
+  {
+   "t": "não",
+   "ini": 82.201,
+   "fim": 82.351,
+   "bloco": "fim"
+  },
+  {
+   "t": "estão",
+   "ini": 82.376,
+   "fim": 82.626,
+   "bloco": "fim"
+  },
+  {
+   "t": "ali",
+   "ini": 82.651,
+   "fim": 82.851,
+   "bloco": "fim"
+  },
+  {
+   "t": "por",
+   "ini": 82.901,
+   "fim": 83.026,
+   "bloco": "fim"
+  },
+  {
+   "t": "acaso.",
+   "ini": 83.051,
+   "fim": 83.542,
+   "bloco": "fim"
+  },
+  {
+   "t": "Cada",
+   "ini": 83.772,
+   "fim": 84.022,
+   "bloco": "fim"
+  },
+  {
+   "t": "uma",
+   "ini": 84.047,
+   "fim": 84.197,
+   "bloco": "fim"
+  },
+  {
+   "t": "tem",
+   "ini": 84.247,
+   "fim": 84.447,
+   "bloco": "fim"
+  },
+  {
+   "t": "medo",
+   "ini": 84.497,
+   "fim": 84.922,
+   "bloco": "fim"
+  },
+  {
+   "t": "de",
+   "ini": 84.972,
+   "fim": 85.047,
+   "bloco": "fim"
+  },
+  {
+   "t": "deixar",
+   "ini": 85.072,
+   "fim": 85.497,
+   "bloco": "fim"
+  },
+  {
+   "t": "o",
+   "ini": 85.522,
+   "fim": 85.547,
+   "bloco": "fim"
+  },
+  {
+   "t": "melhor",
+   "ini": 85.572,
+   "fim": 85.897,
+   "bloco": "fim"
+  },
+  {
+   "t": "pedaço",
+   "ini": 85.947,
+   "fim": 86.372,
+   "bloco": "fim"
+  },
+  {
+   "t": "da",
+   "ini": 86.397,
+   "fim": 86.447,
+   "bloco": "fim"
+  },
+  {
+   "t": "calçada",
+   "ini": 86.497,
+   "fim": 86.972,
+   "bloco": "fim"
+  },
+  {
+   "t": "pra",
+   "ini": 86.997,
+   "fim": 87.072,
+   "bloco": "fim"
+  },
+  {
+   "t": "vizinha.",
+   "ini": 87.097,
+   "fim": 87.582,
+   "bloco": "fim"
+  }
+ ],
+ "duracao": 89.7,
+ "legendas": [
+  {
+   "txt": "Farmácia.",
+   "ini": 0.372,
+   "fim": 1.404
+  },
+  {
+   "txt": "Drogaria.",
+   "ini": 1.404,
+   "fim": 2.372
+  },
+  {
+   "txt": "Outra farmácia.",
+   "ini": 2.372,
+   "fim": 3.639
+  },
+  {
+   "txt": "E mais uma na esquina.",
+   "ini": 3.639,
+   "fim": 5.119
+  },
+  {
+   "txt": "Quem olhou pra essa rua",
+   "ini": 5.119,
+   "fim": 6.394
+  },
+  {
+   "txt": "e achou que cabia mais uma?",
+   "ini": 6.394,
+   "fim": 7.985
+  },
+  {
+   "txt": "Parece erro.",
+   "ini": 7.985,
+   "fim": 9.103
+  },
+  {
+   "txt": "Mas tem uma lógica aí.",
+   "ini": 9.103,
+   "fim": 10.853
+  },
+  {
+   "txt": "O Brasil tem cerca de 94 mil farmácias.",
+   "ini": 10.952,
+   "fim": 14.31
+  },
+  {
+   "txt": "Dá mais ou menos uma pra cada 2.300 pessoas.",
+   "ini": 14.31,
+   "fim": 17.937
+  },
+  {
+   "txt": "Imagina uma rua com clientes",
+   "ini": 18.036,
+   "fim": 19.586
+  },
+  {
+   "txt": "do começo ao fim, e só duas farmácias.",
+   "ini": 19.586,
+   "fim": 22.203
+  },
+  {
+   "txt": "Cada pessoa vai na mais perto.",
+   "ini": 22.203,
+   "fim": 24.174
+  },
+  {
+   "txt": "Com uma em cada ponta,",
+   "ini": 24.174,
+   "fim": 25.469
+  },
+  {
+   "txt": "elas dividem a rua ao meio.",
+   "ini": 25.469,
+   "fim": 27.167
+  },
+  {
+   "txt": "Se a azul anda um pouco pro centro,",
+   "ini": 27.167,
+   "fim": 29.042
+  },
+  {
+   "txt": "ela toma clientes da laranja.",
+   "ini": 29.042,
+   "fim": 30.937
+  },
+  {
+   "txt": "A laranja faz o mesmo.",
+   "ini": 30.937,
+   "fim": 32.545
+  },
+  {
+   "txt": "E as duas terminam coladas, no meio da rua.",
+   "ini": 32.545,
+   "fim": 35.092
+  },
+  {
+   "txt": "O economista Harold Hotelling",
+   "ini": 35.092,
+   "fim": 36.642
+  },
+  {
+   "txt": "publicou esse raciocínio em 1929.",
+   "ini": 36.642,
+   "fim": 39.978
+  },
+  {
+   "txt": "A cidade de São Paulo já tentou impedir.",
+   "ini": 40.098,
+   "fim": 42.833
+  },
+  {
+   "txt": "Uma lei de 1991 só liberava farmácia nova",
+   "ini": 42.833,
+   "fim": 46.733
+  },
+  {
+   "txt": "a 200 metros da mais próxima.",
+   "ini": 46.733,
+   "fim": 48.711
+  },
+  {
+   "txt": "Em 1998, o Supremo derrubou a regra.",
+   "ini": 48.711,
+   "fim": 52.397
+  },
+  {
+   "txt": "Para o tribunal, ela prejudicava o consumidor.",
+   "ini": 52.397,
+   "fim": 55.214
+  },
+  {
+   "txt": "E tem outro motivo pra querer",
+   "ini": 55.335,
+   "fim": 57.185
+  },
+  {
+   "txt": "movimento na porta.",
+   "ini": 57.185,
+   "fim": 58.436
+  },
+  {
+   "txt": "De cada 100 reais vendidos pelas grandes",
+   "ini": 58.436,
+   "fim": 60.761
+  },
+  {
+   "txt": "redes, 31 não são de remédio.",
+   "ini": 60.761,
+   "fim": 63.265
+  },
+  {
+   "txt": "Pra comprar xampu,",
+   "ini": 63.265,
+   "fim": 64.315
+  },
+  {
+   "txt": "ninguém precisa estar doente.",
+   "ini": 64.315,
+   "fim": 66.303
+  },
+  {
+   "txt": "Só precisa estar passando.",
+   "ini": 66.303,
+   "fim": 68.245
+  },
+  {
+   "txt": "Mas ficar perto não garante sobreviver.",
+   "ini": 68.366,
+   "fim": 70.976
+  },
+  {
+   "txt": "Em um ano, até março de 2026,",
+   "ini": 70.976,
+   "fim": 73.651
+  },
+  {
+   "txt": "abriram 5.183 farmácias independentes.",
+   "ini": 73.651,
+   "fim": 77.733
+  },
+  {
+   "txt": "E fecharam 6.355.",
+   "ini": 77.733,
+   "fim": 80.827
+  },
+  {
+   "txt": "Então aquelas quatro não estão ali por acaso.",
+   "ini": 80.926,
+   "fim": 83.772
+  },
+  {
+   "txt": "Cada uma tem medo de deixar o melhor",
+   "ini": 83.772,
+   "fim": 85.947
+  },
+  {
+   "txt": "pedaço da calçada pra vizinha.",
+   "ini": 85.947,
+   "fim": 87.982
+  }
+ ]
+}

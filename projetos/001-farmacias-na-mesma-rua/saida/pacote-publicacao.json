@@ -1,0 +1,33 @@
+{
+ "arquivo": "projetos/001-farmacias-na-mesma-rua/saida/001-farmacias-na-mesma-rua.mp4",
+ "sha256": "2a22c2d74751162ef00219971b0372f7e0af6f6a973fcfc81332081a8783de57",
+ "corpo_api": {
+  "snippet": {
+   "title": "Por que existem tantas farmácias na mesma rua?",
+   "description": "O Brasil tem cerca de 94 mil farmácias, e muitas ficam coladas umas nas outras. A explicação passa por um raciocínio de 1929, uma lei derrubada no Supremo e o xampu da prateleira.\n\nFONTES\nIQVIA/Febrafar (número de farmácias, aberturas e fechamentos)\nIBGE (estimativa de população 2026)\nH. Hotelling, Stability in Competition, The Economic Journal, 1929\nSTF, RE 193.749, Informativos 113 e 226\nAbrafarma (vendas de out/2025 a set/2026)\n\nA simulação é simplificada: supõe preços iguais e clientes distribuídos por igual na rua. Lojas e marcas são fictícias.\nNarração com voz sintética. Animação feita por código.",
+   "tags": [
+    "farmácia",
+    "economia",
+    "negócios",
+    "Hotelling",
+    "varejo",
+    "curiosidades",
+    "Brasil"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "pt-BR",
+   "defaultAudioLanguage": "pt-BR"
+  },
+  "status": {
+   "privacyStatus": "private",
+   "selfDeclaredMadeForKids": false,
+   "containsSyntheticMedia": false,
+   "embeddable": true
+  },
+  "paidProductPlacementDetails": {
+   "hasPaidProductPlacement": false
+  }
+ },
+ "miniatura": "thumbnails/thumb-a.jpg",
+ "legenda": "legendas/legendas.srt"
+}

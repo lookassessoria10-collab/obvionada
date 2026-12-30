@@ -1,0 +1,8 @@
+{
+  "idioma": "pt-br",
+  "nicho": "documentários sobre negócios, empresas, tecnologia, dinheiro e curiosidades econômicas do cotidiano",
+  "voz": {"motor": "kokoro-onnx", "voz": "pm_alex", "velocidade": 1.16, "pausa_frase": 0.2, "pausa_virgula": 0.06, "pausa_bloco": 0.42},
+  "video": {"longo": [1920, 1080], "short": [1080, 1920], "fps": 30, "crf": 17},
+  "audio": {"lufs": -14, "pico_dbtp": -1.5, "efeitos": true, "trilha": false},
+  "publicacao": {"privacidade_padrao": "private", "permitir_publico": false}
+}

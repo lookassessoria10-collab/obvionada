@@ -1,0 +1,159 @@
+1
+00:00:00,372 --> 00:00:01,404
+Farmácia.
+
+2
+00:00:01,404 --> 00:00:02,372
+Drogaria.
+
+3
+00:00:02,372 --> 00:00:03,639
+Outra farmácia.
+
+4
+00:00:03,639 --> 00:00:05,119
+E mais uma na esquina.
+
+5
+00:00:05,119 --> 00:00:06,394
+Quem olhou pra essa rua
+
+6
+00:00:06,394 --> 00:00:07,985
+e achou que cabia mais uma?
+
+7
+00:00:07,985 --> 00:00:09,103
+Parece erro.
+
+8
+00:00:09,103 --> 00:00:10,853
+Mas tem uma lógica aí.
+
+9
+00:00:10,952 --> 00:00:14,310
+O Brasil tem cerca de 94 mil farmácias.
+
+10
+00:00:14,310 --> 00:00:17,937
+Dá mais ou menos uma pra cada 2.300 pessoas.
+
+11
+00:00:18,036 --> 00:00:19,586
+Imagina uma rua com clientes
+
+12
+00:00:19,586 --> 00:00:22,203
+do começo ao fim, e só duas farmácias.
+
+13
+00:00:22,203 --> 00:00:24,174
+Cada pessoa vai na mais perto.
+
+14
+00:00:24,174 --> 00:00:25,469
+Com uma em cada ponta,
+
+15
+00:00:25,469 --> 00:00:27,167
+elas dividem a rua ao meio.
+
+16
+00:00:27,167 --> 00:00:29,042
+Se a azul anda um pouco pro centro,
+
+17
+00:00:29,042 --> 00:00:30,937
+ela toma clientes da laranja.
+
+18
+00:00:30,937 --> 00:00:32,545
+A laranja faz o mesmo.
+
+19
+00:00:32,545 --> 00:00:35,092
+E as duas terminam coladas, no meio da rua.
+
+20
+00:00:35,092 --> 00:00:36,642
+O economista Harold Hotelling
+
+21
+00:00:36,642 --> 00:00:39,978
+publicou esse raciocínio em 1929.
+
+22
+00:00:40,098 --> 00:00:42,833
+A cidade de São Paulo já tentou impedir.
+
+23
+00:00:42,833 --> 00:00:46,733
+Uma lei de 1991 só liberava farmácia nova
+
+24
+00:00:46,733 --> 00:00:48,711
+a 200 metros da mais próxima.
+
+25
+00:00:48,711 --> 00:00:52,397
+Em 1998, o Supremo derrubou a regra.
+
+26
+00:00:52,397 --> 00:00:55,214
+Para o tribunal, ela prejudicava o consumidor.
+
+27
+00:00:55,335 --> 00:00:57,185
+E tem outro motivo pra querer
+
+28
+00:00:57,185 --> 00:00:58,436
+movimento na porta.
+
+29
+00:00:58,436 --> 00:01:00,761
+De cada 100 reais vendidos pelas grandes
+
+30
+00:01:00,761 --> 00:01:03,265
+redes, 31 não são de remédio.
+
+31
+00:01:03,265 --> 00:01:04,315
+Pra comprar xampu,
+
+32
+00:01:04,315 --> 00:01:06,303
+ninguém precisa estar doente.
+
+33
+00:01:06,303 --> 00:01:08,245
+Só precisa estar passando.
+
+34
+00:01:08,366 --> 00:01:10,976
+Mas ficar perto não garante sobreviver.
+
+35
+00:01:10,976 --> 00:01:13,651
+Em um ano, até março de 2026,
+
+36
+00:01:13,651 --> 00:01:17,733
+abriram 5.183 farmácias independentes.
+
+37
+00:01:17,733 --> 00:01:20,827
+E fecharam 6.355.
+
+38
+00:01:20,926 --> 00:01:23,772
+Então aquelas quatro não estão ali por acaso.
+
+39
+00:01:23,772 --> 00:01:25,947
+Cada uma tem medo de deixar o melhor
+
+40
+00:01:25,947 --> 00:01:27,982
+pedaço da calçada pra vizinha.

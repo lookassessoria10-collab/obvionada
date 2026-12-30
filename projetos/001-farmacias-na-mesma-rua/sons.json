@@ -1,0 +1,14 @@
+[
+ {"som":"interruptor","em":"f1","dt":-0.05,"db":-15,"pan":-0.3},{"som":"interruptor","em":"f2","dt":-0.05,"db":-15},{"som":"interruptor","em":"f3","dt":-0.05,"db":-15,"pan":0.2},{"som":"interruptor","em":"f4","dt":-0.05,"db":-15,"pan":0.4},
+ {"som":"sopro","em":"pergunta","dt":-0.3,"db":-22},
+ {"som":"porta","em":"numero","dt":-0.64,"db":-17},{"som":"baque","em":"n94","dt":-0.05,"db":-17},{"som":"baque","em":"n2300","db":-17},{"som":"rajada","em":"numero","dt":2.4,"db":-27},
+ {"som":"baque","em":"duas","dt":0.25,"db":-14,"pan":-0.4},{"som":"baque","em":"duas","dt":0.55,"db":-14,"pan":0.4},{"som":"tique","em":"meio","db":-18},
+ {"som":"sopro","em":"passoA","dt":0.2,"db":-20,"pan":-0.4},{"som":"sopro","em":"passoB","dt":0.1,"db":-20,"pan":0.4},{"som":"baque","em":"colam","dt":0.65,"db":-14},{"som":"baque","em":"autor","db":-20},
+ {"som":"porta","em":"regra","dt":-0.64,"db":-17},
+ {"som":"sopro","em":"raio","dt":-0.4,"db":-18},{"som":"baque","em":"raio","dt":0.3,"db":-18},{"som":"quebra","em":"stf","dt":0.72,"db":-12},{"som":"tique","em":"stf","dt":2.0,"db":-20},{"som":"tique","em":"stf","dt":2.3,"db":-20},{"som":"tique","em":"stf","dt":2.6,"db":-20},{"som":"tique","em":"stf","dt":2.9,"db":-20},
+ {"som":"rajada","em":"produtos","dt":0.1,"db":-26},{"som":"baque","em":"cem","db":-19},{"som":"sopro","em":"trinta","dt":-0.3,"db":-17},{"som":"baque","em":"trinta","dt":0.45,"db":-16},
+ {"som":"porta","em":"fecham","dt":0.6,"db":-14},{"som":"desliga","em":"fecham","dt":1.6,"db":-15},
+ {"som":"rajada","em":"abriram","dt":-2.3,"db":-24},{"som":"rajada","em":"abriram","dt":-0.6,"db":-23},{"som":"rajada","em":"fecharam","dt":-0.6,"db":-24},{"som":"desliga","em":"fecharam","dt":0.4,"db":-18},{"som":"desliga","em":"fecharam","dt":1.2,"db":-18},{"som":"desliga","em":"fecharam","dt":2.0,"db":-18},
+ {"som":"porta","em":"fecham_fim","dt":-0.22,"db":-17},
+ {"som":"porta","em":"FIM","dt":-2.0,"db":-14},{"som":"interruptor","em":"FIM","dt":-1.53,"db":-13}
+]
